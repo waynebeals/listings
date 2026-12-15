@@ -194,11 +194,11 @@ section.wrap{padding-top:40px}
 (function(){
 if(!window.L) return;
 var map=L.map('map',{scrollWheelZoom:false});
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors &copy; CARTO'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
 var C={site:'#1f3a5f',park:'#2f7a4a',uc:'#7a1f3a',obama:'#c9772a',green:'#3c9a3c',metra:'#6b4fa0',shop:'#8a8f99'};
 var pts=[
- ['532–536 E. 61st St. · up to 7 homes',41.7841,-87.6116,'site',true,'right'],
- ['6052 S. Rhodes Ave. · up to 3 homes',41.7841,-87.6125,'site',true,'left'],
+ ['532–536 E. 61st St. · up to 7 homes',41.7841,-87.6116,'site',true,'bottom'],
+ ['6052 S. Rhodes Ave. · up to 3 homes',41.7841,-87.6125,'site',true,'top'],
  ['Washington Park',41.7925,-87.6175,'park',true,'top'],
  ['Jackson Park',41.7795,-87.5790,'park',true,'bottom'],
  ['Lakefront',41.7835,-87.5715,'park',true,'right'],
