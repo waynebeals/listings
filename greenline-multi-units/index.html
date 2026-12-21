@@ -149,6 +149,23 @@ a{color:inherit}
 </section>
 
 <style>
+.lots{position:relative;overflow:hidden;min-height:min(72vh,560px);display:flex;align-items:flex-end;background:#0f1f33 url(video/drone-poster.jpg) center/cover}
+.lots video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lots::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,51,.05) 30%,rgba(15,31,51,.82))}
+.lots .wrap{position:relative;z-index:1;padding:48px 0 40px;color:#fff}
+.lots h2{color:#fff;font-size:clamp(28px,3.8vw,44px);max-width:18em;margin:0 0 10px}
+.lots p{margin:0;max-width:36em;font-size:18px;color:#e4ebf3}
+@media(prefers-reduced-motion:reduce){.lots video{display:none}}
+</style>
+<section class="lots" aria-label="Drone view of new Greenline two-flats">
+  <video autoplay muted loop playsinline preload="metadata" poster="video/drone-poster.jpg" aria-hidden="true"><source src="video/drone.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <h2>Middle-income homes, rising on long-vacant lots</h2>
+    <p>Block by block, Greenline is turning empty South Side lots into solar-powered two-flats that working families can own.</p>
+  </div>
+</section>
+
+<style>
 .gl{padding:60px 0 8px}
 .gl .head{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .gl .head img{width:84px;height:84px;border-radius:6px;background:#fff;border:1px solid var(--line)}
